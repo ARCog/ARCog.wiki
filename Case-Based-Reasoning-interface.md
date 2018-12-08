@@ -1,7 +1,3 @@
-
-**Under Construction! If you need this information/resource at this moment please let us know opening a new  <a href=" https://github.com/ARCog/ARCog/issues ">issue </a>.**
-
-
 The CBR implementation is part of the high-level information of the **ARCog** architecture. This process takes the natural language output coming from the automata and sensors for producing a partial view of the UAV world. 
 
 The incomplete scenes are compared against the cases recorded in the database. Thus, the UAV system can predict behaviors and can evaluate the effectiveness of the current flight plan.
