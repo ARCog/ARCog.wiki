@@ -4,7 +4,7 @@ The architecture will be implemented on the ROS Environment along the lines show
 <p align="center">[[Files/FCU_CPU.png]]</p>
 
 
-
+The cognitive levels where designed to build functionality in accordance with the level of autonomy or decision making of the system. The proposed components layout can be seen in:
 
 
 
