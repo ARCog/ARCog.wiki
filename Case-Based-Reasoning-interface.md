@@ -10,7 +10,7 @@ Each scene is composed by a set of agents present in the frame besides its poten
 
 The high-level representation is shown in the figure below.
 
-**FIGURA!!**
+<p align="center">[[Files/CBR.png]]</p>
 
 The first CBR step is based on the background knowledge and the cases that are collected from the problem. Thus, the applications builds an appropriate case model representation and an initial case database. 
 
