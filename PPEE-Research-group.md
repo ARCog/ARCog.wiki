@@ -1,0 +1,3 @@
+The Master's Degree in Electrical Engineering at the Federal University of Juiz de Fora was created in November 1998. The areas of Electrical Energy Systems and Electronic Systems, aim at the training of human resources, the conduct of research and the deepening of technical and scientific studies.
+
+More information on this research group can be found in : <a href="http://www.ufjf.br/ppee/">http://www.ufjf.br/ppee/</a>. 
