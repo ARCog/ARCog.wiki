@@ -4,6 +4,10 @@
 
 
 
+<p align="center">[[Files/main_logo.png]]</p>
+
+<br>
+
 
 Example of SAR mission (click to watch the video):
 
