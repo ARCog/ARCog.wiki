@@ -1,5 +1,5 @@
 
-Under Construction! If you need this information/resource at this moment please let us know opening a new  <a href=" https://github.com/ARCog/ARCog/issues ">issue </a>.
+**Under Construction! If you need this information/resource at this moment please let us know opening a new  <a href=" https://github.com/ARCog/ARCog/issues ">issue </a>.**
 
 
 In the **ARCog** architecture, the case-based system implementation is part of the high-level information processing, taking the natural language output coming from the automata and sensors data to produce a partial view of the UAV world. This incomplete scene is compared against the cases in the database to predict UAV behaviors and to evaluate if the current flight plan is effective. 
