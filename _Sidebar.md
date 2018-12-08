@@ -20,7 +20,7 @@
 * **More Information**
     - <a href="https://github.com/ARCog/ARCog/wiki/Research-Group-GRIn">Research Group GRIn</a>
     - <a href="https://github.com/ARCog/ARCog/wiki/Publications">Publications</a>
-
+    - <a href="https://github.com/ARCog/ARCog/wiki/Authors">Authors</a>
 
 
 
