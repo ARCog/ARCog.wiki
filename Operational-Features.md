@@ -2,7 +2,7 @@ The main operational features are:
 
 **·         Library of software components for aerial robotics:**
 
-The proposed framework presents a library of for aerial robotic systems programmed in C++.
+The proposed framework presents a library for aerial robotic systems programmed in C++.
 
  
 
