@@ -7,21 +7,20 @@
     - <a href="https://github.com/ARCog/ARCog/wiki/License">License</a>
 
 * **Details**
-    - ARCog HMI
-    - 
-    - 
-    - 
-
+    - <a href="https://github.com/ARCog/ARCog/wiki/ARCog-Architecture">ARCog Architecture</a> 
+    - <a href="https://github.com/ARCog/ARCog/wiki/ARCog-HMI">ARCog HMI</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/Case-based-reasoning-interface">Case based reasoning interface</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/Existing-databases">Existing databases</a>
 
 *  **FAQ**
-    - Install ARCog modules
-    - Operational Features
-    - 
-    - 
+    - <a href="https://github.com/ARCog/ARCog/wiki/Install-ARCog-modules">Install ARCog modules</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/Operational-features">Operational features</a>
+
 
 * **More Information**
     - <a href="https://github.com/ARCog/ARCog/wiki/Research-Group-GRIn">Research Group GRIn</a>
     - <a href="https://github.com/ARCog/ARCog/wiki/Publications">Publications</a>
+
 
 
 
