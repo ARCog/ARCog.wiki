@@ -2,4 +2,4 @@
 
 This cognitive architecture was created to be an available open-source tool for researches and developers.
 
-ARCog is a cognitive architecture for building different system configurations. The main advantage is the flexibility for assisting developers to build their own system in a wide range of applications running in different hardware.  The ARCog runs on conventional laptops and run on onboard computers like the odroid, Bebop, PixHawk, among others.
+**ARCog** is a cognitive architecture for building different system configurations. The main advantage is the flexibility for assisting developers to build their own system in a wide range of applications running in different hardware.  The **ARCog** runs on conventional laptops and run on onboard computers like the odroid, Bebop, PixHawk, among others.
