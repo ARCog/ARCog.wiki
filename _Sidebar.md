@@ -13,8 +13,10 @@
     - <a href="https://github.com/ARCog/ARCog/wiki/Existing-databases">Existing databases</a>
 
 *  **FAQ**
-    - <a href="https://github.com/ARCog/ARCog/wiki/Install-ARCog-modules">Install ARCog modules</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/Development-stage">Development stage</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/Install-ARCog-modules">How to install ARCog modules</a>
     - <a href="https://github.com/ARCog/ARCog/wiki/Operational-features">Operational features</a>
+    - <a href="https://github.com/ARCog/ARCog/wiki/FAQ">FAQ</a>
 
 
 * **More Information**
