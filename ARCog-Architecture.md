@@ -3,10 +3,12 @@ A comprehensive look in the complete ARCog architecture detail is currently unde
 The architecture will be implemented on the ROS Environment along the lines shown in the Figure bellow:
 <p align="center">[[Files/FCU_CPU.png]]</p>
 
-
+<br>
+<br>
 The cognitive levels where designed to build functionality in accordance with the level of autonomy or decision making of the system. The proposed components layout can be seen in:
 
-
+<br>
+<br>
 
 <p align="center">[[Files/cognitive_levels.png]]</p>
 
