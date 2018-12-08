@@ -4,5 +4,9 @@ The architecture will be implemented on the ROS Environment along the lines show
 <p align="center">[[Files/FCU_CPU.png]]</p>
 
 
+
+
+
+
 <p align="center">[[Files/cognitive_levels.png]]</p>
 
