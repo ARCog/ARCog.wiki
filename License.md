@@ -10,4 +10,4 @@ Under Construction! If you need this information/resource at this moment please 
 
 * **Open Source Computer Vision library ([OpenCV](https://opencv.org/))**, not included in the source of the architecture.
 
-* **myCBR ([myCBR](http://ww1.mycbr-project.net/)**, not included in the sourch of the architecture.
+* **myCBR ([myCBR](http://ww1.mycbr-project.net/))**, not included in the sourch of the architecture.
